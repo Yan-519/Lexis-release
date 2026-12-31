@@ -1,0 +1,4 @@
+# Lexis Release Notes
+
+## Highlights
+- 
